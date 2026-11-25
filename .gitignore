@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+*.py[cod]
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.part
+raw_data/for_SnowCast/open_meteo_previous_runs/responses/
